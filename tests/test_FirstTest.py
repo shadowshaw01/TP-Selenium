@@ -30,6 +30,8 @@ class Test_FirstTest(BaseTest): # héritage
         header.select_menu()
         header.select_subMenu()
         
+        sleep(5)
+
         productlist = ProductlistPage(self.driver)
         productlist.clickOn_FilterInStock()
         sleep (3)
