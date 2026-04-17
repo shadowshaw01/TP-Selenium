@@ -6,7 +6,7 @@ class ProductlistPage():
 
     def __init__(self, driver: WebDriver):
         self.driver = driver
-        self.AvailabilityFilter = '//*[@id="mz-filter-panel-0-5"]/div/div[1]/div/label'
+        self.AvailabilityFilter = '//label[@for="mz-fss-0--1"]'
         self.img_ProductItem = '(//div[@class="carousel-item active"]/img[@class="lazy-load"])[3]'
 
     def clickOn_FilterInStock(self) :
